@@ -1,0 +1,3 @@
+@echo off
+cd /d C:\MoneyChung_Global_Scanner
+python -m streamlit run dashboard.py

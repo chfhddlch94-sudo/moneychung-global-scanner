@@ -1,0 +1,27 @@
+{
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1BRu5ZZURmv7uRBQqhzaVGgk0ZNARRQ_GpDNv7XkTyDc/edit",
+  "cred_file": "moneychung-cred.json",
+  "update_cycle": "daily",
+  "eps_tracking_tickers": [
+    "NVDA",
+    "TSLA",
+    "PLTR",
+    "FSLR",
+    "SMCI",
+    "APP",
+    "AMD",
+    "RBLX",
+    "RKLB",
+    "SOFI",
+    "PGY",
+    "TIGR",
+    "OKLO",
+    "QCOM",
+    "MSFT",
+    "AAPL",
+    "ORCL",
+    "SHOP",
+    "META",
+    "LLY"
+  ]
+}
